@@ -1,6 +1,6 @@
 # A second proof that the average kissing number in dimension three is at least 12.616859
 
-**whiteshade15**, 25 December 2026, version 2. *Not peer reviewed: no independent specialist has read this proof.*
+**Cyrus White (whiteshade15)**, 25 December 2026, version 2. *Not peer reviewed: no independent specialist has read this proof.*
 
 **Theorem.** κ₃ ≥ (1028802 − 7680√2)/80681 = 12.616859481…
 
@@ -112,7 +112,7 @@ The general argument (Coxeter group facts, convexity, Euler relation, Lemma 2) i
 
 ## Use of AI
 
-The proof, both programs and this text were produced by Claude, an AI system by Anthropic, under the direction of whiteshade15. No independent human expert has reviewed them. The proof in [2] was, according to its author, also produced with Claude, so the agreement of the two proofs is weaker evidence than agreement between two human authors would be.
+The proof, both programs and this text were produced by Claude, an AI system by Anthropic, under the direction of Cyrus White (whiteshade15). No independent human expert has reviewed them. The proof in [2] was, according to its author, also produced with Claude, so the agreement of the two proofs is weaker evidence than agreement between two human authors would be.
 
 ## References
 
